@@ -41,6 +41,7 @@ Gerade bei KI-Entwürfen lohnt sich eine Prüfung auf typische Fehler und steife
 - ⭐ [LanguageTool](https://languagetool.org/de) - Rechtschreib-, Grammatik- und Stilprüfung für Deutsch und über 30 weitere Sprachen, Kern als [Open Source](https://github.com/languagetool-org/languagetool).
 - [DeepL Write](https://www.deepl.com/de/write) - KI-Schreibassistent, der Sätze umformuliert und Stil, Ton und Klarheit verbessert.
 - [Duden-Mentor](https://mentor.duden.de/) - Rechtschreib- und Grammatikprüfung des Duden, kostenlos mit Zeichenbegrenzung.
+- [Revise AI](https://www.revise.net/) - KI-Lektorat für eigene Texte: schlägt Verbesserungen bei Grammatik, Klarheit und Stil als nachverfolgte Änderungen vor, die man einzeln annimmt oder ablehnt. Über 40 Sprachen, Oberfläche auf Englisch, kostenloser Plan mit 2.000 Wörtern im Monat.
 - [WORTLIGA Textanalyse](https://wortliga.de/textanalyse/) - Kostenlose Analyse auf Verständlichkeit, Prägnanz und Stil, zum Beispiel Füllwörter und lange Sätze.
 
 ## Klappentext und Marketingtexte
