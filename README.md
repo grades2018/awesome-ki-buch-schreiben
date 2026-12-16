@@ -6,7 +6,7 @@ Viele Listen zu KI-Schreibtools sind auf Englisch und auf englische Texte ausgel
 
 ⭐ = Empfehlung.
 
-## Inhalt
+## Contents
 
 - [Bücher mit KI planen und entwerfen](#bücher-mit-ki-planen-und-entwerfen)
 - [Schreibprogramme](#schreibprogramme)
@@ -16,6 +16,7 @@ Viele Listen zu KI-Schreibtools sind auf Englisch und auf englische Texte ausgel
 - [Kostenlose Rechner und Open-Source-Werkzeuge](#kostenlose-rechner-und-open-source-werkzeuge)
 - [Ratgeber und Communitys](#ratgeber-und-communitys)
 - [Verwandte Listen](#verwandte-listen)
+- [Mitmachen](#mitmachen)
 
 ## Bücher mit KI planen und entwerfen
 
