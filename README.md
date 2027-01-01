@@ -32,6 +32,7 @@ Klassische Programme für lange Manuskripte, ohne oder mit wenig KI.
 
 - ⭐ [Papyrus Autor](https://www.papyrus.de/) - Schreibprogramm für Autorinnen und Autoren mit Werkzeugen für Romanplanung, Überarbeitung und Stilanalyse.
 - [Manuskript](https://www.theologeek.ch/manuskript/) - Kostenloses Open-Source-Programm für Romane mit Gliederung, Figurenbögen und Schneeflockenmethode, mit deutscher Übersetzung.
+- [Quarry](https://thestoryshack.com/de/writer/novel-writing-software/) - Schreibprogramm im Browser mit Figurenprofilen neben dem Manuskript und Wortzielen für einzelne Kapitel.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Bewährtes Schreibprogramm, um lange Texte in Szenen und Kapiteln zu organisieren und zu exportieren.
 - [Ulysses](https://ulysses.app/) - Schreib-App für Mac, iPad und iPhone aus Leipzig, mit Markdown und Export nach DOCX, EPUB und PDF.
 
